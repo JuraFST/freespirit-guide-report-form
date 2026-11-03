@@ -1,5 +1,5 @@
 export const CONFIG = {
-  appsScriptExecUrl: 'https://script.google.com/macros/s/AKfycbxNHeTz0HBskYAp_GlW4MeLLwF7IVjlGLZ9r4m3e_VNf5P0M_MUf-9Xb3ZmyJqt3nXQ/exec',
+  appsScriptExecUrl: 'https://script.google.com/macros/s/AKfycbzMtWWgqMeh0urjc_ejboaS37YLEXX7XzU69dlajC_Jw0tpgOvkb215aV742JirBc2k/exec',
   cities: [
     { code: 'zg', label: 'Zagreb' },
     { code: 'du', label: 'Dubrovnik' },
