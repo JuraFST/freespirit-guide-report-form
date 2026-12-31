@@ -786,7 +786,7 @@ input.field-invalid, select.field-invalid {
 :root[data-theme="dark"] .title-city-icon,
 :root[data-theme="dark"] .city-flyer,
 :root[data-theme="dark"] #city-buttons button::before { filter: invert(1); }
-:root[data-theme="dark"] .dodai-logo { filter: brightness(1.6); }
+:root[data-theme="dark"] .dodai-logo { content: url("dodai-logo-on-dark.svg"); }
 
 /* Theme change crossfades one snapshot of the whole page (app.js), so text,
    backgrounds, icon filters and SVG backgrounds all switch together. */
